@@ -1,0 +1,241 @@
+/* Start Main Rules Style */
+
+:root{
+
+     
+  --mainbg: #edf2f8;
+  --secondbg: #fff ;
+  --threebg: #49556b;
+  --textcolor:#15263b ;
+  --sharebg: #7085a0;
+  --paragraph: #686f79;
+
+  --imgbg-color: #DCE5EE;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color:var(--mainbg) ;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 30px;
+}
+
+
+
+.container{
+    display: flex;
+    max-width: 600px;
+    border-radius:10px ;
+    overflow: hidden;
+    margin: 25px;
+
+    
+    
+}
+
+/* End Main Rules Style */
+
+/* Start artical Style */
+
+.img_box{
+    width: 40%;
+    overflow: hidden;
+}
+
+.img_box img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.article_content{
+    width: 60%;
+    height: 100%;
+    padding: 25px;
+    background-color: var(--secondbg) ;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+ .text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.text h3{
+    color: var(--textcolor);
+    text-align: start;
+}
+
+.text p{
+
+    color: var(--textcolor);
+
+    text-align: start;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/*  End Artical Style */
+
+
+/* Start  Proof Style */
+
+
+.proof{
+    display: flex;
+    justify-content: space-between;
+}
+
+.proof_content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.img_avatar{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.img_avatar img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.proof_content h5{
+    color: var(--textcolor);
+
+
+}
+
+.proof_content h5 span{
+    display: block;
+    color: var(--paragraph);
+
+}
+
+
+/* Social Link Style  */
+
+
+.social_link{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    align-self: center;
+    background-color: var(--imgbg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+/* Share Link Style */
+
+.social_link img{
+    display: block;
+    width: 50%;
+    height: 100%;
+    object-fit: contain;
+    position: relative;
+    cursor: pointer;
+
+}
+
+.tooltib_content{
+    visibility: hidden;
+    background-color: var(--textcolor);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 370px;
+    padding: 12px 25px;
+    border-radius: 10px;
+
+}
+
+.tooltib_content span{
+    color: var(--paragraph);
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+.tooltib_content img{
+    display: block;
+    width: 20px;
+    height: 20px;
+}
+
+.tooltib_content::after{
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: #15263b transparent transparent;
+}
+
+.social_link:hover .tooltib_content{
+    visibility: visible;
+}
+
+
+/* End Proof Style  */
+
+
+/* Resposive Design */
+
+@media screen and (min-width: 150px) and (max-width: 600px){
+
+    
+    .container{
+        flex-direction: column;
+        
+    }
+
+    .img_box, .article_content{
+        width: 100%;
+        height: 50%;
+        
+    
+
+    }
+
+    .tooltib_content{
+    bottom: 80px;
+
+    }
+
+    
+
+
+
+    
+}
